@@ -1,0 +1,2365 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spare-parts</title>
+    <!-- bootstrap  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.rtl.min.css"
+        integrity="sha384-Xbg45MqvDIk1e563NLpGEulpX6AvL404DP+/iCgW9eFa2BqztiwTexswJo2jLMue" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- css  -->
+    <link rel="stylesheet" href="assets/style.css">
+    <!-- font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <!-- bootstrap icon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- start nav -->
+    <nav class="">
+        <div class=" container">
+            <div class="row d-flex align-items-center justify-content-between mt-2 mt-lg-0">
+                <div class="col-lg-8 col-6 d-flex align-items-center px-0">
+                    <!-- Logo 1 (همیشه نمایش داده میشه) -->
+                    <a href="#">
+                        <img src="./assets/img/logo1.webp" alt="Logo 1" class="logo-1  px-0">
+                    </a>
+                    <a href="#" class="d-lg-flex d-none">
+                        <img src="./assets/img/logo2.webp" alt="Logo 2" class="logo-2 img-fluid mt-4 px-0">
+                    </a>
+                    <!-- Search Form -->
+                    <div class="flex-grow-1 ms-lg-0 ms-1 mt-3 ">
+                        <form action="" class="d-flex align-items-center position-relative">
+                            <input type="text" class="form-control input-search" placeholder="جستجو" aria-label="جستجو">
+                            <span class="icon-search position-absolute top-50 end-0 translate-middle-y me-lg-3 ">
+                                <i class="bi bi-search text-secondary"></i>
+                            </span>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6 px-0 mx-0 mt-3">
+                    <ul class="nav list-unstyled justify-content-end align-items-center">
+                        <li
+                            class=" nav-item icon-box-nav fw-bold fs-5 d-flex align-items-center justify-content-center position-relative  rounded-2 me-2">
+                            <a href="" class="">
+                                <i class="bi bi-bell fw-bold fs-5 pt-1 d-inline-block"></i>
+                                <span
+                                    class="nav-badge  nav-badge-1 position-absolute  text-white d-flex align-items-center justify-content-center">۲</span>
+                            </a>
+                        </li>
+                        <li
+                            class=" nav-item icon-box-nav fw-bold fs-5 d-flex align-items-center justify-content-center rounded-2 me-2 position-relative">
+                            <a href="">
+                                <i class="bi bi-cart3 fw-bold fs-5 pt-1 d-inline-block"></i>
+                                <span
+                                    class="nav-badge nav-badge-2 position-absolute  text-white d-flex align-items-center justify-content-center">۵۵</span>
+                            </a>
+                        </li>
+                        <li class="nav-item d-lg-flex d-none">
+                            <a href="" class="btn-login btn  text-decoration-none fw-bold  text-white ">
+                                ورود وثبت نام
+                            </a>
+                        </li>
+                        <!-- User profile -->
+                        <!-- <li class="nav-item d-lg-flex d-none">
+                            <a href="" class="btn-login btn d-flex align-items-center  text-decoration-none fw-bold  text-white ">
+                                <div>
+                                    <img src="assets/img/4d1c4f6f7a8e3e6822882de080e46240a1058bf4.webp" alt="" class="User-profile-main-page rounded-circle">
+                                </div>
+                                <span class="" style="font-size: 12px;">حسین بهدانی</span>
+                            </a>
+                        </li> -->
+                        <li class="nav-item d-lg-none d-flex ">
+                            <a href=""
+                                class=" icon-box-nav-login rounded d-flex align-items-center justify-content-center text-decoration-none ">
+                                <i class="bi bi-person-video fs-5 mt-1 "></i>
+                            </a>
+                        </li>
+                        <!-- User profile -->
+                        <!-- <li class="nav-item d-lg-none d-flex">
+                            <a href=""
+                                class=" icon-box-nav-login rounded d-flex align-items-center justify-content-center text-decoration-none ">
+                                <div>
+                                    <img src="assets/img/4d1c4f6f7a8e3e6822882de080e46240a1058bf4.webp" alt="" class="User-profile-main-page rounded-circle">
+                                </div>
+                            </a>
+                        </li> -->
+                    </ul>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="d-flex align-items-center justify-content-between bg-white rounded  mx-0">
+                    <nav class=" nav-box d-lg-flex d-none align-items-center ">
+                        <ul class="nav list-unstyled">
+                            <li class="nav-item Category-nav rounded-3 d-flex align-items-center mt-1">
+                                <a href="#" class="text-decoration-none fw-semibold" onclick="toggleCategorySubmenu()">
+                                    <i class="bi bi-layout-wtf fw-bold ps-2 pt-2 fs-6"></i>
+                                    دسته بندی کالا
+                                </a>
+                            </li>
+                            <li class="nav-item   position-relative">
+                                <a href="spare-parts.html" class="text-Main-page text-decoration-none nav-link fw-semibold">
+                                    <i class="bi bi-house fw-bold fs-6"></i>
+                                    صفحه اصلی
+                                </a>
+                                <span class="span_danger_nav rounded-top-3 position-absolute "></span>
+                            </li>
+                            <div class="border-right-nav mt-2 ms-2"></div>
+                            <li class="nav-item mt-1 ms-lg-2">
+                                <a href="Blog page.html" class="text-decoration-none text-black nav-link fw-semibold line-bottom">
+                                    بلاگ
+                                </a>
+                            </li>
+                            <div class="border-right-nav mt-2 ms-2"></div>
+                            <li class="nav-item mt-1 ms-lg-2">
+                                <a href="about.html" class="text-decoration-none text-black nav-link fw-semibold line-bottom">
+                                    درباره ما
+                                </a>
+                            </li>
+                            <div class="border-right-nav mt-2 ms-2"></div>
+                            <li class="nav-item mt-1 ms-lg-2">
+                                <a href="call.html" class="text-decoration-none text-black nav-link fw-semibold line-bottom">
+                                    تماس با ما
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <!-- responsive nav  -->
+                    <!-- Offcanvas Sidebar -->
+                    <div class="offcanvas offcanvas-start" id="nav">
+                        <div class="offcanvas-header">
+                            <div class="box_logo d-flex ">
+                                <a href="#">
+                                    <img src="./assets/img/logo1.webp" alt="Logo 1" class="logo-1  px-0">
+                                </a>
+                                <a href="#">
+                                    <img src="./assets/img/logo2.webp" alt="Logo 2" class="logo-2 img-fluid mt-3 px-0">
+                                </a>
+                            </div>
+                            <button type="button" class="btn-close " data-bs-dismiss="offcanvas"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <ul class="nav list-unstyled flex-column">
+                                <li class="nav-item  fw-bold bg-white rounded-3 mb-2">
+                                    <a href="spare-parts.html" class="nav-link  text-decoration-none my-1">
+                                        صفحه اصلی</a>
+                                </li>
+                                <li class="nav-item fs-16 fw-bold bg-white rounded-3 mb-2">
+                                    <a href="Blog page.html" class="nav-link text-decoration-none text-black fs-16 my-1"> وبلاگ</a>
+                                </li>
+                                <li class="nav-item fs-16 fw-bold bg-white rounded-3 mb-2">
+                                    <a href="about.html" class="nav-link text-decoration-none text-black fs-16 my-1"> درباره
+                                        ما</a>
+                                </li>
+                                <li class="nav-item fs-16 fw-bold bg-white rounded-3 mb-2">
+                                    <a href="call.html" class="nav-link text-decoration-none text-black fs-16 my-1"> تماس با ما
+                                    </a>
+                                </li>
+                            </ul>
+                            <div class="row g-2">
+                                <div class="col-4  py-2">
+                                    <a href="#" class="text-decoration-none text-black" data-bs-toggle="offcanvas" data-bs-target="#sparkSidebar" aria-controls="sparkSidebar" role="button">
+                                        <div
+                                            class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3 h-100">
+                                            <img src="assets/img/e79c2204d0e985445706074d54624b5fdb068b4e.webp" alt=""
+                                                class="Product-categories-img">
+                                            <span class="Product-categories-text fw-semibold pt-2">سوزن انژکتور و ریل
+                                                سوخت</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-4  py-2">
+                                    <a href="#" class="text-decoration-none text-black" data-bs-toggle="offcanvas" data-bs-target="#sparkSidebar" aria-controls="sparkSidebar" role="button">
+                                        <div
+                                            class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3 h-100">
+                                            <img src="assets/img/998e63146fe12ee119afab793a30602f3e325228.webp" alt=""
+                                                class="Product-categories-img">
+                                            <span class="Product-categories-text fw-semibold pt-2">منبع اگزوز</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-4  py-2 ">
+                                    <a href="#" class="text-decoration-none text-black" data-bs-toggle="offcanvas" data-bs-target="#sparkSidebar" aria-controls="sparkSidebar" role="button">
+                                        <div
+                                            class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3 h-100">
+                                            <img src="assets/img/d236095972d2e95bf4e240171a9acbabc28b8466.webp" alt=""
+                                                class="Product-categories-img">
+                                            <span class="Product-categories-text fw-semibold pt-2">میل سوپاپ تقویتی و
+                                                amz</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-4 py-2 mt-0 pt-0">
+                                    <a href="#" class="text-decoration-none text-black" data-bs-toggle="offcanvas" data-bs-target="#sparkSidebar" aria-controls="sparkSidebar" role="button">
+                                        <div
+                                            class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3 h-100">
+                                            <img src="assets/img/34af6e1d31306e4272034f3f0b352ddf8b597381.webp" alt=""
+                                                class="Product-categories-img">
+                                            <span class="Product-categories-text fw-semibold pt-2">کیت مکش</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-4  py-2 mt-0 pt-0">
+                                    <a href="#" class="text-decoration-none text-black" data-bs-toggle="offcanvas" data-bs-target="#sparkSidebar" aria-controls="sparkSidebar" role="button">
+                                        <div
+                                            class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3  h-100">
+                                            <img src="assets/img/426783a48692436097abdab534b7079a9c4cdbc1.webp" alt=""
+                                                class="Product-categories-img">
+                                            <span class="Product-categories-text fw-semibold pt-2">هدرز</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-4  py-2 mt-0 pt-0">
+                                    <a href="#" class="text-decoration-none text-black" data-bs-toggle="offcanvas" data-bs-target="#sparkSidebar" aria-controls="sparkSidebar" role="button">
+                                        <div
+                                            class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3  h-100">
+                                            <img src="assets/img/35a587c6742a413aa1ab2ebb2b6f93e2b0f86da1.webp" alt=""
+                                                class="Product-categories-img">
+                                            <span class="Product-categories-text fw-semibold pt-2">شمع</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-4  py-2 mt-0 pt-0">
+                                    <a href="#" class="text-decoration-none text-black" data-bs-toggle="offcanvas" data-bs-target="#sparkSidebar" aria-controls="sparkSidebar" role="button">
+                                        <div
+                                            class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3  h-100">
+                                            <img src="assets/img/e72a206583464a7102531bab6b405717849dd633.webp" alt=""
+                                                class="Product-categories-img">
+                                            <span class="Product-categories-text fw-semibold pt-2">وایر تقویتی</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-4  py-2 mt-0 pt-0">
+                                    <a href="#" class="text-decoration-none text-black" data-bs-toggle="offcanvas" data-bs-target="#sparkSidebar" aria-controls="sparkSidebar" role="button">
+                                        <div
+                                            class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3  h-100">
+                                            <img src="assets/img/965f11af4fbfdabf40d8385f20ba35ed511a500d.webp" alt=""
+                                                class="Product-categories-img">
+                                            <span class="Product-categories-text fw-semibold pt-2">تبدیل و فلنج</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-4  py-2 mt-0  pt-0">
+                                    <a href="" class="text-decoration-none text-black">
+                                        <div
+                                            class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3  h-100">
+                                            <img src="assets/img/4918c504a72a52d1a985c5e251f70298031fbd1f.webp" alt=""
+                                                class="Product-categories-img">
+                                            <span class="Product-categories-text fw-semibold pt-2">منیفولد</span>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Spark Plug Filter Offcanvas (right side) -->
+                    <div class="offcanvas offcanvas-start" tabindex="-1" id="sparkSidebar" aria-labelledby="sparkSidebarLabel">
+                        <div class="offcanvas-header">
+                            <h5 class="offcanvas-title" id="sparkSidebarLabel">شمع</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body px-2">
+                            <div class="accordion" id="sparkAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingModel">
+                                        <button class="accordion-button collapsed d-flex align-items-center justify-content-between" type="button" data-bs-toggle="collapse" data-bs-target="#collapseModel" aria-expanded="false" aria-controls="collapseModel">
+                                            <span class="fw-bold slider-offcanvas2">براساس مدل ماشین</span>
+                                            <i class="bi bi-chevron-down"></i>
+                                        </button>
+                                    </h2>
+                                    <div id="collapseModel" class="accordion-collapse collapse" aria-labelledby="headingModel" data-bs-parent="#sparkAccordion">
+                                        <div class="accordion-body p-0">
+                                            <ul class="list-unstyled Category-list ps-4 my-2">
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع پراید
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع تیبا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع کوییک
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع پژو
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ال نود
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ۲۰۶
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع سمند
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ساینا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع دنا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ریو
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع رانا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع چانگان
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingBrand">
+                                        <button class="accordion-button collapsed d-flex align-items-center justify-content-between" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBrand" aria-expanded="false" aria-controls="collapseBrand">
+                                            <span class="fw-bold slider-offcanvas2">براساس برند</span>
+                                            <i class="bi bi-chevron-down"></i>
+                                        </button>
+                                    </h2>
+                                    <div id="collapseBrand" class="accordion-collapse collapse" aria-labelledby="headingBrand" data-bs-parent="#sparkAccordion">
+                                        <div class="accordion-body p-0">
+                                            <ul class="list-unstyled Category-list ps-4 my-2">
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع پراید
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع تیبا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع کوییک
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع پژو
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ال نود
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ۲۰۶
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع سمند
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ساینا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع دنا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ریو
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع رانا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع چانگان
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingMaterial">
+                                        <button class="accordion-button collapsed d-flex align-items-center justify-content-between" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMaterial" aria-expanded="false" aria-controls="collapseMaterial">
+                                            <span class="fw-bold slider-offcanvas2">براساس جنس</span>
+                                            <i class="bi bi-chevron-down"></i>
+                                        </button>
+                                    </h2>
+                                    <div id="collapseMaterial" class="accordion-collapse collapse" aria-labelledby="headingMaterial" data-bs-parent="#sparkAccordion">
+                                        <div class="accordion-body p-0">
+                                            <ul class="list-unstyled Category-list ps-4 my-2">
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع پراید
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع تیبا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع کوییک
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع پژو
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ال نود
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ۲۰۶
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع سمند
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ساینا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع دنا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع ریو
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع رانا
+                                                    </a>
+                                                </li>
+                                                <li class=" mt-2  d-flex align-items-center">
+                                                    <a href="" class="text-decoration-none text-white ">
+                                                        <i class="bi bi-circle-fill text-secondary pe-1"></i>
+                                                        شمع چانگان
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Button to open the offcanvas sidebar -->
+                    <button class="btn btn-light d-lg-none bg-transparent border-0 text-black fs-2 ps-1 pt-2" type="button"
+                        data-bs-toggle="offcanvas" data-bs-target="#nav" aria-controls="nav">
+                        <i class="bi bi-list"></i>
+                    </button>
+                    <!-- responsive nav  -->
+                    <div class="call-box-nav d-flex align-items-center ">
+                        <div class=" d-lg-block">
+                            <a href="tel:056 32401164" class="fw-semibold ps-2  text-decoration-none text-black">
+                                ۳۲۴۰۱۱۶۴ ۰۵۶</a>
+                            <span class="d-block">تماس با پشتیبانی</span>
+                        </div>
+                        <i class="bi bi-telephone  fs-4 ms-2 mt-2"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- end nav -->
+
+    <!-- start Category submenu -->
+    <div id="categorySubmenu" class="d-none">
+        <div class="row">
+            <div class="col-4  px-0">
+                <div class="">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('sham')">
+                        <div class=" p-2 rounded-top List-car-parts-item category-item">
+                            <img src="assets/img/35a587c6742a413aa1ab2ebb2b6f93e2b0f86da1.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">شمع</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('wire')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/e72a206583464a7102531bab6b405717849dd633.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">وایر تقویتی</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('headers')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/426783a48692436097abdab534b7079a9c4cdbc1.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">هدرز</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('exhaust')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/998e63146fe12ee119afab793a30602f3e325228.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">منبع اگزوز</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('manifold')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/4918c504a72a52d1a985c5e251f70298031fbd1f.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">منیفولد</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('converter')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/965f11af4fbfdabf40d8385f20ba35ed511a500d.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">تبدیل و فلنج</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('injector')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/e79c2204d0e985445706074d54624b5fdb068b4e.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">سوزن انژکتور و ریل سوخت</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('suction')">
+                        <div class=" p-2 rounded-bottom List-car-parts-item category-item">
+                            <img src="assets/img/34af6e1d31306e4272034f3f0b352ddf8b597381.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">کیت مکش</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="col-4  px-0 d-none category-column" id="headersColumn2">
+                <div class="pt-3 ps-3">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-layout-wtf fs-6"></i>
+                        <span class="Category-submenu-title fw-bold ps-2">براساس جنس</span>
+                    </div>
+                    <ul class="list-unstyled Category-list Category-submenu-title text-black">
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none  text-black">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                میل سوپاپ تقویتی و amz
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                سوزن انژکتور و ریل سوخت
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-4  px-0 d-none category-column" id="headersColumn3">
+                <div class="pt-3 ps-3">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-layout-wtf fs-6"></i>
+                        <span class="Category-submenu-title fw-bold ps-2">براساس مدل ماشین</span>
+                    </div>
+                    <ul class="list-unstyled Category-list Category-submenu-title text-black">
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none  text-black">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز پراید
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز ۲۰۶
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز EF۷
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز TU۵
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز ۴۰۵
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز تیبا
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز پارس
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end Category submenu -->
+
+    <!-- start auto scroll slider -->
+    <section class="py-3">
+        <div class="container auto-scroll-slider">
+            <button class="auto-scroll-btn prev" type="button" aria-label="قبلی">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+            <button class="auto-scroll-btn next" type="button" aria-label="بعدی">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="row auto-scroll-track" id="">
+                <!-- slide 1 -->
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/1d26fac80e84b51352095b7997eb4e9ca8d50538 (1).webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">نمای فروشگاه</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/5a5634b30ad51623c282f3e56a80828ca8252f90.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">لوازم جانبی خودرو</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/1d26fac80e84b51352095b7997eb4e9ca8d50538 (1).webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">نمای فروشگاه</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/41962e3f536474a9c970a5a3de5e1299a8eaac9a.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">نکات خرید</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/6b94e63746325ae42ff5764c77ab84b87d66680d.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">اصل یا تقلبی</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/87293bf6a8fe60b4adceb3fed6eab71cbd432853.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">شعب فروشگاه</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/eb6bec9d15333fcbada3630a2b387abe251e9ed4.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">ماشین آلات راهسازی</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/602e00759102ad8bc6d011d5fbc975578c443eed (1).webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">راهنمای جامع خرید لوازم یدکی</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/5b08156d88973829d0503dcb1081e264c3b1b20e.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">قطعات موتور خودرو</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/3895b7cad3a54aa8e8bab6283dfb8299aa74e47e.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">لوازم ماشین های سنگین</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/7e10a7da8006587ff6e23cae4dea4b0512a89f65.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">قطعات تقلبی خودرو</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/602e00759102ad8bc6d011d5fbc975578c443eed (1).webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">راهنمای جامع خرید لوازم یدکی</span>
+                    </a>
+                </div>
+                <!-- slide 2 -->
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/1d26fac80e84b51352095b7997eb4e9ca8d50538 (1).webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">نمای فروشگاه</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/5a5634b30ad51623c282f3e56a80828ca8252f90.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">لوازم جانبی خودرو</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/1d26fac80e84b51352095b7997eb4e9ca8d50538 (1).webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">نمای فروشگاه</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/41962e3f536474a9c970a5a3de5e1299a8eaac9a.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">نکات خرید</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/6b94e63746325ae42ff5764c77ab84b87d66680d.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">اصل یا تقلبی</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/87293bf6a8fe60b4adceb3fed6eab71cbd432853.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">شعب فروشگاه</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/eb6bec9d15333fcbada3630a2b387abe251e9ed4.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">ماشین آلات راهسازی</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/602e00759102ad8bc6d011d5fbc975578c443eed (1).webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">راهنمای جامع خرید لوازم یدکی</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/5b08156d88973829d0503dcb1081e264c3b1b20e.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">قطعات موتور خودرو</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/3895b7cad3a54aa8e8bab6283dfb8299aa74e47e.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">لوازم ماشین های سنگین</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/7e10a7da8006587ff6e23cae4dea4b0512a89f65.webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">قطعات تقلبی خودرو</span>
+                    </a>
+                </div>
+                <div class="col-lg-1 col-3">
+                    <a href=""
+                        class="auto-scroll-main-box d-flex flex-column align-items-center text-decoration-none text-black ">
+                        <div class="auto-scroll-box rounded-circle ">
+                            <img src="assets/img/602e00759102ad8bc6d011d5fbc975578c443eed (1).webp" alt=""
+                                class="auto-scroll-img rounded-circle ">
+                        </div>
+                        <span class="fw-semibold pt-2 auto-scroll-title text-center">راهنمای جامع خرید لوازم یدکی</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end auto scroll slider -->
+
+    <!-- start header slider -->
+    <header class="py-lg-5 py-2">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 px-0 header-slider-row">
+                    <!-- Carousel -->
+                    <div id="demo" class="carousel slide position-relative" data-bs-ride="carousel">
+                        <!-- Indicators/dots -->
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                        </div>
+                        <!-- The slideshow/carousel -->
+                        <div class="carousel-inner   rounded">
+                            <div class="carousel-item active">
+                                <div class="slider-header-main-box d-flex">
+                                    <div class=" slider-header-right-box py-lg-5 py-3">
+                                        <span class="text-white fw-bold header-slider-title ps-lg-5  px-1">جایی برای
+                                            اصالت</span>
+                                        <span class="text-danger fw-bold header-slider-title">قطعات اورجینال</span>
+                                        <p class="header-slider-text text-white ps-lg-5 px-1  py-lg-1 py-1 ">با خرید
+                                            لوازم یدکی اصل و با
+                                            کیفیت عمر خودروهای خود را افزایش دهید. فروشگاه تخصصی احمدی ، ارائه کننده
+                                            انواع لوازم یدکی اورجینال خودرو، به صورت آنلاین و حضوری کالای مورد نیاز شما
+                                            را با بالاترین کیفیت در اختیار شما قرار می دهند.</p>
+                                    </div>
+                                    <div class="slider-header-left-box d-flex justify-content-end position-relative ">
+                                        <img src="assets/img/ae70a56e24b8ffbb57da7757981aa8cc0fbab8e8.webp" alt=""
+                                            class="header-slider-img position-absolute ">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="slider-header-main-box d-flex">
+                                    <div class=" slider-header-right-box py-lg-5 py-3">
+                                        <span class="text-white fw-bold header-slider-title ps-lg-5  px-1">جایی برای
+                                            اصالت</span>
+                                        <span class="text-danger fw-bold header-slider-title">قطعات اورجینال</span>
+                                        <p class="header-slider-text text-white ps-lg-5 px-1  py-lg-1 py-1 ">با خرید
+                                            لوازم یدکی اصل و با
+                                            کیفیت عمر خودروهای خود را افزایش دهید. فروشگاه تخصصی احمدی ، ارائه کننده
+                                            انواع لوازم یدکی اورجینال خودرو، به صورت آنلاین و حضوری کالای مورد نیاز شما
+                                            را با بالاترین کیفیت در اختیار شما قرار می دهند.</p>
+                                    </div>
+                                    <div class="slider-header-left-box d-flex justify-content-end position-relative ">
+                                        <img src="assets/img/ae70a56e24b8ffbb57da7757981aa8cc0fbab8e8.webp" alt=""
+                                            class="header-slider-img position-absolute ">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="slider-header-main-box d-flex">
+                                    <div class=" slider-header-right-box py-lg-5 py-3">
+                                        <span class="text-white fw-bold header-slider-title ps-lg-5  px-1">جایی برای
+                                            اصالت</span>
+                                        <span class="text-danger fw-bold header-slider-title">قطعات اورجینال</span>
+                                        <p class="header-slider-text text-white ps-lg-5 px-1  py-lg-1 py-1 ">با خرید
+                                            لوازم یدکی اصل و با
+                                            کیفیت عمر خودروهای خود را افزایش دهید. فروشگاه تخصصی احمدی ، ارائه کننده
+                                            انواع لوازم یدکی اورجینال خودرو، به صورت آنلاین و حضوری کالای مورد نیاز شما
+                                            را با بالاترین کیفیت در اختیار شما قرار می دهند.</p>
+                                    </div>
+                                    <div class="slider-header-left-box d-flex justify-content-end position-relative ">
+                                        <img src="assets/img/ae70a56e24b8ffbb57da7757981aa8cc0fbab8e8.webp" alt=""
+                                            class="header-slider-img position-absolute ">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="">
+                                <img src="assets/img/Rectangle 6.webp" alt="" class="rec-under-indicat">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- end header slider -->
+
+    <!-- start Product categories -->
+    <section class=" py-lg-0 py-2">
+        <div class="container px-0  Product-categories-container">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="sec-title position-relative d-flex align-items-center flex-row">
+                    <img src="./assets/img/Rectangle 21 (1).webp" alt="" class="img-fluid z-1">
+                    <div
+                        class="sec-title-box-view position-absolute d-flex align-items-center rounded z-2 fw-bold ms-1">
+                    </div>
+                    <span class="title position-absolute z-3 fw-bold ms-2">
+                        دسته بندی محصولات
+                    </span>
+                </div>
+                <a href="Category page.html" class="d-flex align-items-center view-all text-decoration-none ">
+                    <span class="fw-bold pe-1 mt-1">مشاهده همه</span>
+                    <div class="icon-box  d-flex justify-content-center align-items-center pt-1"><i
+                            class="bi bi-chevron-left"></i></div>
+                </a>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-12 d-none d-lg-block">
+                    <div class="row">
+                        <div class="col-lg-3 col-6 py-lg-3 py-2">
+                            <a href="Category page.html" class="text-decoration-none text-black">
+                                <div
+                                    class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3  h-100">
+                                    <img src="assets/img/e79c2204d0e985445706074d54624b5fdb068b4e.webp" alt=""
+                                        class="Product-categories-img">
+                                    <span class="Product-categories-text fw-semibold pt-2">شمع</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 py-lg-3 py-2">
+                            <a href="Category page.html" class="text-decoration-none text-black">
+                                <div
+                                    class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3  h-100">
+                                    <img src="assets/img/998e63146fe12ee119afab793a30602f3e325228.webp" alt=""
+                                        class="Product-categories-img">
+                                    <span class="Product-categories-text fw-semibold pt-2">وایر تقویتی</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 py-lg-3 py-2">
+                            <a href="Category page.html" class="text-decoration-none text-black">
+                                <div
+                                    class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3  h-100">
+                                    <img src="assets/img/d236095972d2e95bf4e240171a9acbabc28b8466.webp" alt=""
+                                        class="Product-categories-img">
+                                    <span class="Product-categories-text fw-semibold pt-2">تبدیل و فلنج</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 py-lg-3 py-2">
+                            <a href="Category page.html" class="text-decoration-none text-black">
+                                <div
+                                    class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3  h-100">
+                                    <img src="assets/img/34af6e1d31306e4272034f3f0b352ddf8b597381.webp" alt=""
+                                        class="Product-categories-img">
+                                    <span class="Product-categories-text fw-semibold pt-2">هدرز</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <div class="row">
+                        <div class="col-lg-3 col-6 py-lg-3 py-2">
+                            <a href="Category page.html" class="text-decoration-none text-black">
+                                <div
+                                    class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3 h-100">
+                                    <img src="assets/img/e79c2204d0e985445706074d54624b5fdb068b4e.webp" alt=""
+                                        class="Product-categories-img">
+                                    <span class="Product-categories-text fw-semibold pt-2">سوزن انژکتور و ریل
+                                        سوخت</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 py-lg-3 py-2">
+                            <a href="Category page.html" class="text-decoration-none text-black">
+                                <div
+                                    class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3 h-100">
+                                    <img src="assets/img/998e63146fe12ee119afab793a30602f3e325228.webp" alt=""
+                                        class="Product-categories-img">
+                                    <span class="Product-categories-text fw-semibold pt-2">منبع اگزوز</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 py-lg-3 py-2 d-lg-block d-none">
+                            <a href="Category page.html" class="text-decoration-none text-black">
+                                <div
+                                    class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3 h-100">
+                                    <img src="assets/img/d236095972d2e95bf4e240171a9acbabc28b8466.webp" alt=""
+                                        class="Product-categories-img">
+                                    <span class="Product-categories-text fw-semibold pt-2">میل سوپاپ تقویتی و amz</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 py-lg-3 py-2 d-lg-block d-none">
+                            <a href="Category page.html" class="text-decoration-none text-black">
+                                <div
+                                    class="bg-white Product-categories-main-box d-flex flex-column justify-content-start text-center align-items-center rounded py-3 h-100">
+                                    <img src="assets/img/34af6e1d31306e4272034f3f0b352ddf8b597381.webp" alt=""
+                                        class="Product-categories-img">
+                                    <span class="Product-categories-text fw-semibold pt-2">کیت مکش</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end Product categories -->
+
+    <!-- start Special sale -->
+    <section class="Special-sale-section py-3 py-lg-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-12 px-0">
+                    <div class=" ps-lg-3 ps-3 rounded-start text-white py-lg-5 py-3 Special-sale-right-box h-100">
+                        <span class="d-block Special-sale-title fw-bolder">فروش ویــــژه</span>
+                        <span class="Special-sale-text fw-semibold d-block py-1">تا پایان شهریور ماه</span>
+                        <div class="horizontal-line rounded"></div>
+                        <p class="Special-sale-text pt-3 ">تخفیف ویژه برروی انواع لوازم یدکی خودرو ، فقط تا پایان شهریور
+                            ماه فرصت باقیست.</p>
+                        <a href=""
+                            class="d-flex align-items-center text-white view-all text-decoration-none w-50 pb-lg-0 pb-5">
+                            <span class="fw-bold pe-1 mt-1">مشاهده همه</span>
+                            <div class="icon-box  d-flex justify-content-center align-items-center pt-1"><i
+                                    class="bi bi-chevron-left"></i></div>
+                        </a>
+                        <img src="assets/img/b0d0c4d0cfcfe0bc34232c0d9ddc5040163b26e9.webp" alt=""
+                            class="Special-sale-pic">
+                    </div>
+                </div>
+                <div class="col-lg-9 col-12 bg-white rounded-end Special-sale-left-box px-0 px-lg-3 ">
+                    <div class="row g-3  py-lg-3">
+                        <div class="col-lg-3 col-6 ">
+                            <a href="" class="text-decoration-none text-black w-100 h-100 ">
+                                <div
+                                    class="box-candle-wires  px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                                    <div
+                                        class="fw-semibold shopping-discount-box-main-page d-flex justify-content-center align-items-center rounded-3">
+                                        ۲۵٪</div>
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <img src="./assets/img/1a4f07d4b3bdbb02ac85d23b749681907d7ca815.webp" alt=""
+                                            class="img-fluid wires-img">
+                                    </div>
+                                    <div class="d-flex flex-column flex-grow-1">
+                                        <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">هدرز پراید
+                                            یورو ۴ استیل hz power</span>
+                                        <div
+                                            class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2 ">
+                                            <i class="bi bi-cart3 fw-bold fs-5 ps-1  ps-2"></i>
+                                            <span
+                                                class="previous-price  text-decoration-line-through ps-lg-4 ps-3">۱,۸۵۰,۰۰۰</span>
+                                            <span class="price-wires fw-semibold ps-lg-3 ps-1 ">۱,۶۵۰,۰۰۰تومان</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 ">
+                            <a href="" class="text-decoration-none text-black w-100 h-100">
+                                <div
+                                    class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <img src="./assets/img/4918c504a72a52d1a985c5e251f70298031fbd1f.webp" alt=""
+                                            class="img-fluid wires-img">
+                                    </div>
+                                    <div class="d-flex flex-column flex-grow-1">
+                                        <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">هدرز پراید
+                                            یورو ۴ استیل hz power</span>
+                                        <div
+                                            class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2 ">
+                                            <i class="bi bi-cart3 fw-bold fs-5 ps-1  ps-2"></i>
+                                            <span
+                                                class="previous-price  text-decoration-line-through ps-lg-4 ps-3">۱,۸۵۰,۰۰۰</span>
+                                            <span class="price-wires fw-semibold ps-lg-3 ps-1 ">۱,۶۵۰,۰۰۰تومان</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 ">
+                            <a href="" class="text-decoration-none text-black w-100 h-100">
+                                <div
+                                    class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                                    <div
+                                        class="fw-semibold shopping-discount-box-main-page d-flex justify-content-center align-items-center rounded-3">
+                                        ۲۵٪</div>
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <img src="./assets/img/89bc25750da1cb72d71d2ac6e5a3d9cb103d4b59.webp" alt=""
+                                            class="img-fluid wires-img">
+                                    </div>
+                                    <div class="d-flex flex-column flex-grow-1">
+                                        <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">هدرز پراید
+                                            یورو ۴ استیل hz power</span>
+                                        <div
+                                            class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2 ">
+                                            <i class="bi bi-cart3 fw-bold fs-5 ps-1  ps-2"></i>
+                                            <span
+                                                class="previous-price  text-decoration-line-through ps-lg-4 ps-3">۱,۸۵۰,۰۰۰</span>
+                                            <span class="price-wires fw-semibold ps-lg-3 ps-1 ">۱,۶۵۰,۰۰۰تومان</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 ">
+                            <a href="" class="text-decoration-none text-black w-100 h-100">
+                                <div
+                                    class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <img src="./assets/img/8b1c88be174822da33a40e1e6480b1fb70cca074.webp" alt=""
+                                            class="img-fluid wires-img">
+                                    </div>
+                                    <div class="d-flex flex-column flex-grow-1">
+                                        <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">سنتر پژو سایز
+                                            ۵۵</span>
+                                        <div
+                                            class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2 ">
+                                            <i class="bi bi-cart3 fw-bold fs-5 ps-1  ps-2"></i>
+                                            <span
+                                                class="previous-price  text-decoration-line-through ps-lg-4 ps-3">۱,۸۵۰,۰۰۰</span>
+                                            <span class="price-wires fw-semibold ps-lg-3 ps-1 ">۱,۶۵۰,۰۰۰تومان</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 ">
+                            <a href="" class="text-decoration-none text-black w-100 h-100">
+                                <div
+                                    class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <img src="./assets/img/34b8274ad4981b3655e0dfb4fdfd47b274288604.webp" alt=""
+                                            class="img-fluid wires-img">
+                                    </div>
+                                    <div class="d-flex flex-column flex-grow-1">
+                                        <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">شمع چامپیون
+                                            دبل-CHAMPION RC8PYPB</span>
+                                        <div
+                                            class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2 ">
+                                            <i class="bi bi-cart3 fw-bold fs-5 ps-1  ps-2"></i>
+                                            <span
+                                                class="previous-price  text-decoration-line-through ps-lg-4 ps-3">۱,۸۵۰,۰۰۰</span>
+                                            <span class="price-wires fw-semibold ps-lg-3 ps-1 ">۱,۶۵۰,۰۰۰تومان</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 ">
+                            <a href="" class="text-decoration-none text-black w-100 h-100">
+                                <div
+                                    class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                                    <div
+                                        class="fw-semibold shopping-discount-box-main-page d-flex justify-content-center align-items-center rounded-3">
+                                        ۲۵٪</div>
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <img src="./assets/img/04939a38c2e2caca52b9efcaed2f7dd9d780e926.webp" alt=""
+                                            class="img-fluid wires-img">
+                                    </div>
+                                    <div class="d-flex flex-column flex-grow-1">
+                                        <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">تبدیل دریچه
+                                            گاز نیسان به xum</span>
+                                        <div
+                                            class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2 ">
+                                            <i class="bi bi-cart3 fw-bold fs-5 ps-1  ps-2"></i>
+                                            <span
+                                                class="previous-price  text-decoration-line-through ps-lg-4 ps-3">۱,۸۵۰,۰۰۰</span>
+                                            <span class="price-wires fw-semibold ps-lg-3 ps-1 ">۱,۶۵۰,۰۰۰تومان</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 ">
+                            <a href="" class="text-decoration-none text-black w-100 h-100">
+                                <div
+                                    class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <img src="./assets/img/4c4c7f85ed10b27ac51370ae3c0bd0dc965c5a12.webp" alt=""
+                                            class="img-fluid wires-img">
+                                    </div>
+                                    <div class="d-flex flex-column flex-grow-1">
+                                        <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">دریچه گاز
+                                            نیسان وارداتی</span>
+                                        <div
+                                            class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2 ">
+                                            <i class="bi bi-cart3 fw-bold fs-5 ps-1  ps-2"></i>
+                                            <span
+                                                class="previous-price  text-decoration-line-through ps-lg-4 ps-3">۱,۸۵۰,۰۰۰</span>
+                                            <span class="price-wires fw-semibold ps-lg-3 ps-1 ">۱,۶۵۰,۰۰۰تومان</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6 ">
+                            <a href="" class="text-decoration-none text-black w-100 h-100">
+                                <div
+                                    class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                                    <div
+                                        class="fw-semibold shopping-discount-box-main-page d-flex justify-content-center align-items-center rounded-3">
+                                        ۲۵٪</div>
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <img src="./assets/img/cff1755df1ff8dce8e13011a639fb4243d5723d6.webp" alt=""
+                                            class="img-fluid wires-img">
+                                    </div>
+                                    <div class="d-flex flex-column flex-grow-1">
+                                        <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">هدرز تیبا
+                                            استیل hz power</span>
+                                        <div
+                                            class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                            <i class="bi bi-cart3 fw-bold fs-5 ps-1  ps-2"></i>
+                                            <span
+                                                class="previous-price  text-decoration-line-through ps-lg-4 ps-3">۱,۸۵۰,۰۰۰</span>
+                                            <span class="price-wires fw-semibold ps-lg-3 ps-1 ">۱,۶۵۰,۰۰۰تومان</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end Special sale -->
+
+    <!-- start Candles and wires  -->
+    <section class="my-lg-4 my-3 ">
+        <div class="container px-0">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="sec-title position-relative d-flex align-items-center flex-row">
+                    <img src="./assets/img/Rectangle 21 (1).webp" alt="" class="img-fluid z-1">
+                    <div
+                        class="sec-title-box-view position-absolute d-flex align-items-center rounded z-2 fw-bold ms-1">
+                    </div>
+                    <span class="title position-absolute z-3 fw-bold ms-2">
+                        شمع و وایر
+                    </span>
+                </div>
+                <a href="Product search page.html" class="d-flex align-items-center view-all text-decoration-none ">
+                    <span class="fw-bold pe-1">مشاهده همه</span>
+                    <div class="icon-box  d-flex justify-content-center align-items-center pt-1"><i
+                            class="bi bi-chevron-left"></i></div>
+                </a>
+            </div>
+
+            <div class="row my-lg-1 my-2 g-2 g-lg-4">
+                <div class="col-6 col-lg-2 ">
+                    <a href="Product search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/5b0057e0f6ec29c69f16955f471c3d0633a97118.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">وایربوت ۹۰L –
+                                    برو</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2 ">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-2  ">
+                    <a href="Product search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/42c319686dbd055c914e3d6609c2687fb86b3b64.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">شمع بوش نیکلی پایه
+                                    بلند کد
+                                    HR9SE0X ساخت آلمان</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-2  d-lg-flex d-none">
+                    <a href="Product search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/34b8274ad4981b3655e0dfb4fdfd47b274288604.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2  py-2 py-lg-3 fw-semibold">وایربوت ۹۰L –
+                                    برو</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-2 d-lg-flex d-none">
+                    <a href="Product search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/84cd9c5ef8322ebbfc0513b329ccf4bbbc72f8f1.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2  py-2 py-lg-3 fw-semibold">وایربوت ۹۰L –
+                                    برو</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-2 d-lg-flex d-none">
+                    <a href="Product search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/ea29b2a6f9fffee0720c208068ed8ea44729500d.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2  py-2 py-lg-3 fw-semibold">شمع اکیوم فرانسه
+                                    یورو۴ مدل ۸۵۹۴
+                                    کد RZC62H5ET</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-2 d-lg-flex d-none">
+                    <a href="Product search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/5b0057e0f6ec29c69f16955f471c3d0633a97118.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2  py-2 py-lg-3 fw-semibold">شمع چمپیون آمریکا
+                                    ایریدیوم پایه
+                                    بلند مدل ۹۰۳۳ کد ...</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end Candles and wires  -->
+
+    <!-- start Commercial department -->
+    <section class="my-lg-5 my-3">
+        <div class="container ">
+            <div class="row">
+                <div class="col-12 Commercial-department-main-box rounded">
+                    <div class="row d-flex justify-content-center">
+                        <div class="col-lg-8 col-12 px-0 ps-lg-5">
+                            <div class=" text-white  py-lg-5 ps-lg-5 py-4 ps-2 Commercial-department-box">
+                                <span class="Commercial-department-text fw-bolder">بازرگانی احمدی</span>
+                                <div class="horizontal-line2 rounded mt-1"></div>
+                                <p class="Commercial-department-para fw-semibold pt-3">بازرگانی احمدی یک فروشگاه تخصصی
+                                    لوازم یدکی خودرو می باشد که هم خرید به صورت اینترنتی و هم به صورت حضوری را برای
+                                    مشتریان فراهم می کنند و کالای مورد نیاز شما را با بالاترین کیفیت در اختیار شما قرار
+                                    می دهند.</p>
+                                <a href="about.html"
+                                    class="d-flex align-items-center view-all text-white text-decoration-none w-25">
+                                    <span class="fw-bold pe-1 ">مشاهده همه</span>
+                                    <div class="icon-box  d-flex justify-content-center align-items-center pt-1"><i
+                                            class="bi bi-chevron-left"></i></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <img src="assets/img/519c39bb5463f3da61aecad9abaca3bfae2d14a7.webp" alt=""
+                        class="Commercial-department-pic1 d-lg-block d-none">
+                    <img src="assets/img/519c39bb5463f3da61aecad9abaca3bfae2d14a77777.webp" alt=""
+                        class="Commercial-department-pic2">
+                    <img src="assets/img/Mask group.webp" alt="" class="Commercial-department-pic3">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end Commercial department -->
+
+    <!-- start strengthen  -->
+    <section class="my-lg-5 ">
+        <div class="container px-0">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="sec-title position-relative d-flex align-items-center flex-row">
+                    <img src="./assets/img/Rectangle 21 (1).webp" alt="" class="img-fluid z-1">
+                    <div
+                        class="sec-title-box-view position-absolute d-flex align-items-center rounded z-2 fw-bold ms-1">
+                    </div>
+                    <span class="title position-absolute z-3 fw-bold ms-2">
+                        تقویت و تیونینگ
+                    </span>
+                </div>
+                <a href="search page.html" class="d-flex align-items-center view-all text-decoration-none ">
+                    <span class="fw-bold pe-1">مشاهده همه</span>
+                    <div class="icon-box  d-flex justify-content-center align-items-center pt-1"><i
+                            class="bi bi-chevron-left"></i></div>
+                </a>
+            </div>
+            <div class="row my-lg-1 my-2 g-2 g-lg-4">
+                <div class="col-6 col-lg-2 ">
+                    <a href="search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/97eeb059092f7c162cea47d0224995f7e429cbfd.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">وایربوت ۹۰L –
+                                    برو</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2 ">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-2  ">
+                    <a href="search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/28c2368b3862ba546099187b592f803762d5222b.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2 py-2 py-lg-3 fw-semibold">شمع بوش نیکلی پایه
+                                    بلند کد
+                                    HR9SE0X ساخت آلمان</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-2  d-lg-flex d-none">
+                    <a href="search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/b9bc89d333763de023f3e4eb4cf4ecb63d6ad23c.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2  py-2 py-lg-3 fw-semibold">وایر بوت تقویتی ۲۰۶
+                                    تیپ ۲</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-2  d-lg-flex d-none">
+                    <a href="search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/0a047dfed37b5437c1c971169f713e9eaf7e4566.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2  py-2 py-lg-3 fw-semibold">وایر بوت نقره کاری
+                                    تیوفایو</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-2 d-lg-flex d-none">
+                    <a href="search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/cbfb0ba286a28676414736b6bc7b2de556189bd0.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2  py-2 py-lg-3 fw-semibold">وایر بوت تقویتی
+                                    رانا</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-2 ps-1 ">۱٬۶۵۰٬۰۰۰تومان</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-2 d-lg-flex d-none">
+                    <a href="search page.html" class="text-decoration-none text-black w-100 h-100">
+                        <div
+                            class="box-candle-wires px-2 py-2 bg-white rounded border-bottom-wires border-top border-end border-start h-100">
+                            <div class="d-flex align-items-center justify-content-center">
+                                <img src="./assets/img/7aaf930ba9ce44c4b39d8425a2b00ea67fcc7df9.webp" alt=""
+                                    class="img-fluid wires-img">
+                            </div>
+                            <div class="d-flex flex-column flex-grow-1">
+                                <span class="title-wires d-block mt-lg-2  py-2 py-lg-3 fw-semibold">وایر ابر تقویتی
+                                    نیسان یورو ۴ ۹
+                                    میل</span>
+                                <div class="box-price-wires d-flex align-items-center flex-row rounded mt-auto py-2">
+                                    <i class="bi bi-cart3 fw-bold fs-5 ps-2  "></i>
+                                    <span
+                                        class="previous-price  text-decoration-line-through ps-lg-2 ps-3 d-none">۱٬۸۵۰٬۰۰۰</span>
+                                    <span class="price-wires fw-semibold ps-lg-5 ps-2">تماس بگیرید</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end strengthen  -->
+
+    <!-- start Branches -->
+    <section class=" Branches-sec my-lg-3 my-3">
+        <div class="container  ">
+            <div class="row">
+                <div class="col-lg-6 col-12 px-0">
+                    <div class=" Branches-right-main-box h-100">
+                        <img src="assets/img/Subtract.webp" alt="" class="Branches-right-img img-fluid">
+                        <span class="Branches-title-right fw-bolder">شعبه بیرجنــــــد</span>
+                        <div class="tel-loc-box1">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-telephone-fill fs-4 text-white pt-1"></i>
+                                <a href="tel:056  324 1164"
+                                    class="text-decoration-none text-white fw-bold Branches-phone1 ps-3">۱۱۶۴ ۳۲۴
+                                    ۰۵۶</a>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-map-fill fs-4 text-white pb-3"></i>
+                                <address class="Branches-location1 text-white fw-bold pb-1 ps-3">خراسان جنوبی،
+                                    حاجی‌آباد، ولایت ۱۶</address>
+                            </div>
+                        </div>
+                        <img src="assets/img/Branches-pic2.webp" alt="" class="Branches-right-pic1">
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12 px-0  pt-lg-0 pt-3">
+                    <div class=" Branches-left-main-box h-100">
+                        <img src="assets/img/Subtract2.webp" alt="" class="Branches-left-img img-fluid">
+                        <span class="Branches-title-left fw-bolder">شعبه زاهــــدان</span>
+                        <div class="tel-loc-box2 ">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-telephone-fill fs-4 text-white pt-1"></i>
+                                <a href="tel:  3435  444  0900"
+                                    class="text-decoration-none text-white fw-bold Branches-phone2 ps-3">۳۴۳۵ ۴۴۴
+                                    ۰۹۰۰</a>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-map-fill fs-4 text-white pb-3"></i>
+                                <address class="Branches-location2 text-white fw-bold pb-1 ps-3">زاهدان، جمهوری ۱۸ متری
+                                    گل‌ها، روبه‌روی گل‌ها ۱۴</address>
+                            </div>
+                        </div>
+                        <img src="assets/img/Branches-pic1.webp" alt="" class="Branches-right-pic2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end Branches -->
+
+    <!-- start Blog -->
+    <section class="my-lg-5 ">
+        <div class="container px-0">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="sec-title position-relative d-flex align-items-center flex-row">
+                    <img src="./assets/img/Rectangle 21 (1).webp" alt="" class="img-fluid z-1">
+                    <div
+                        class="sec-title-box-view position-absolute d-flex align-items-center rounded z-2 fw-bold ms-1">
+                    </div>
+                    <span class="title position-absolute z-3 fw-bold ms-2">
+                        وبلاگ
+                    </span>
+                </div>
+                <a href="Blog page.html" class="d-flex align-items-center view-all text-decoration-none ">
+                    <span class="fw-bold pe-1">مشاهده همه</span>
+                    <div class="icon-box  d-flex justify-content-center align-items-center pt-1"><i
+                            class="bi bi-chevron-left"></i></div>
+                </a>
+            </div>
+            <div class="row my-lg-1 my-2 g-2 g-lg-4">
+                <div class="col-6 col-lg-3 blog-main-box">
+                    <a href="single blog.html" class="text-decoration-none text-black  h-100">
+                        <div class=" rounded">
+                            <img src="assets/img/440a77c9b5d4780200633ac6cc922167ff89b936.webp" alt=""
+                                class="blog-img rounded">
+                            <span class="blog-title fw-semibold ps-1 mt-2 d-block"
+                                style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">منیفولد هوا NFS
+                                پلاس TU5؛ انتخابی هوشمندانه</span>
+                            <div class="d-flex justify-content-between align-items-center px-1 py-1">
+                                <span class="blog-date">۱۶ اردیبهشت ۱۴۰۴</span>
+                                <a href="" class="blog-link text-decoration-none fw-semibold">ادامه مطلب</a>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-3 blog-main-box">
+                    <a href="single gas valve.html" class="text-decoration-none text-black  h-100">
+                        <div class=" rounded">
+                            <img src="assets/img/d27def40ca0298c774c596bd5de558427e4c2dd0.webp" alt=""
+                                class="blog-img rounded">
+                            <span class="blog-title fw-semibold ps-1 mt-2 d-block"
+                                style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">منیفولد NFS پلاس
+                                TU5؛ انتخابی هوشمندانه</span>
+                            <div class="d-flex justify-content-between align-items-center px-1 py-1">
+                                <span class="blog-date">۱۶ اردیبهشت ۱۴۰۴</span>
+                                <a href="" class="blog-link text-decoration-none fw-semibold">ادامه مطلب</a>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-3 blog-main-box d-lg-block d-none">
+                    <a href="single blog.html" class="text-decoration-none text-black  h-100">
+                        <div class=" rounded">
+                            <img src="assets/img/f539d051c168a4e4adeda8e4712eb8d3913b58e7.webp" alt=""
+                                class="blog-img rounded">
+                            <span class="blog-title fw-semibold ps-1 mt-2 d-block"
+                                style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">منیفولد هوا NFS
+                                پلاس TU5؛ انتخابی هوشمندانه</span>
+                            <div class="d-flex justify-content-between align-items-center px-1 py-1">
+                                <span class="blog-date">۱۶ اردیبهشت ۱۴۰۴</span>
+                                <a href="" class="blog-link text-decoration-none fw-semibold">ادامه مطلب</a>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-lg-3 blog-main-box d-lg-block d-none">
+                    <a href="single gas valve.html" class="text-decoration-none text-black h-100">
+                        <div class=" rounded">
+                            <img src="assets/img/24773948bb49b31bad16dbd6be5a293ca47c7a81.webp" alt=""
+                                class="blog-img rounded">
+                            <span class="blog-title fw-semibold ps-1 mt-2 d-block"
+                                style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">منیفولد هوا NFS
+                                پلاس TU5؛ انتخابی هوشمندانه</span>
+                            <div class="d-flex justify-content-between align-items-center px-1 py-1">
+                                <span class="blog-date">۱۶ اردیبهشت ۱۴۰۴</span>
+                                <a href="" class="blog-link text-decoration-none fw-semibold">ادامه مطلب</a>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end Blog -->
+
+    <!-- start instagram  -->
+    <section class="my-lg-4 ">
+        <div class="container px-0">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="sec-title position-relative d-flex align-items-center flex-row">
+                    <img src="./assets/img/Rectangle 21 (1).webp" alt="" class="img-fluid z-1">
+                    <div
+                        class="sec-title-box-view position-absolute d-flex align-items-center rounded z-2 fw-bold ms-1">
+                    </div>
+                    <span class="title position-absolute z-3 fw-bold ms-2">
+                        پیج ما در اینستاگرام
+                    </span>
+                </div>
+                <a href="" class="d-flex align-items-center view-all text-decoration-none ">
+                    <span class="fw-bold pe-1">مشاهده همه</span>
+                    <div class="icon-box  d-flex justify-content-center align-items-center pt-1"><i
+                            class="bi bi-chevron-left"></i></div>
+                </a>
+            </div>
+            <div class="row  mx-0 py-3">
+                <div class="col-lg-4 ">
+                    <div class="position-relative d-lg-block d-flex justify-content-center">
+                        <img src="./assets/img/80365a11a142e49ade370b94ae582d588fd97ae3.webp" alt=""
+                            class="instagram-mobile position-relative  d-flex align-items-center justify-content-center   img-fluid">
+                        <img src="" alt="" class="bg-instagram-mobile position-absolute ">
+                    </div>
+                </div>
+                <div class="col-lg-8  px-0 mx-0">
+                    <div class="row g-2 ">
+                        <div class="col-lg-3 col-6">
+                            <a href="">
+                                <div class="">
+                                    <img src="./assets/img/b78d027a1d732d094c4583484a7755584adcd82d.webp" alt=""
+                                        class="img-fluid instagram-item rounded ">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6">
+                            <a href="">
+                                <div class="">
+                                    <img src="./assets/img/d3c468d0da366971bc7e4077718842f75a6d5bc7.webp" alt=""
+                                        class="img-fluid instagram-item rounded">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6">
+                            <a href="">
+                                <div class="">
+                                    <img src="./assets/img/13d828c76497c2eb3a689fc7c09270d4012e1747.webp" alt=""
+                                        class="img-fluid instagram-item rounded">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6">
+                            <a href="">
+                                <div class="">
+                                    <img src="./assets/img/2d8ec24a986036cde58d9a22002aed2ea463e146.webp" alt=""
+                                        class="img-fluid instagram-item rounded">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6">
+                            <a href="">
+                                <div class="">
+                                    <img src="./assets/img/2d8ec24a986036cde58d9a22002aed2ea463e146.webp" alt=""
+                                        class="img-fluid instagram-item rounded">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6">
+                            <a href="">
+                                <div class="">
+                                    <img src="./assets/img/3e53f78f9be4851eff9b7cd369aed9d0da4f32cf.webp" alt=""
+                                        class="img-fluid instagram-item rounded">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6">
+                            <a href="">
+                                <div class="">
+                                    <img src="./assets/img/0d866469fe6811be58ec0e43b53be9058956130d.webp" alt=""
+                                        class="img-fluid instagram-item rounded">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-6">
+                            <a href="">
+                                <div class="">
+                                    <img src="./assets/img/063902033e125ddeb8782825a146f7261c3fe2cc (1).webp" alt=""
+                                        class="img-fluid instagram-item rounded">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end instagram  -->
+
+    <!-- start Statistics and information -->
+    <section>
+        <div class="container  my-5">
+            <div class="row g-5 px-0 mx-0">
+                <div class="col-lg-3 col-6 ">
+                    <div
+                        class="information-item my-lg-5  position-relative d-flex align-items-center justify-content-center flex-column">
+                        <div>
+                            <img src="./assets/img/users-svgrepo-com 2.webp" alt=""
+                                class="information-img position-absolute ">
+                        </div>
+                        <div class="position-relative">
+                            <span class="information-number fw-bold pe-lg-2 pe-1">۱٬۹۹۳</span>
+                            <span class="information-icon fw-bold position-absolute "><i class="bi bi-plus"></i></span>
+                        </div>
+                        <span class="information-name d-block fw-bold">تعداد کاربران</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-6">
+                    <div
+                        class="information-item my-lg-5  position-relative d-flex align-items-center justify-content-center flex-column">
+                        <div>
+                            <img src="./assets/img/shopping-cart-svgrepo-com (1) 3.webp" alt=""
+                                class="information-img position-absolute pt-lg-2 pt-1">
+                        </div>
+                        <div class="position-relative">
+                            <span class="information-number fw-bold  pe-lg-2 pe-1">۱۰٬۴۱۹</span>
+                            <span class="information-icon fw-bold position-absolute "><i class="bi bi-plus"></i></span>
+                        </div>
+                        <span class="information-name d-block fw-bold"> سابقه فروش</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-6">
+                    <div
+                        class="information-item my-lg-5  position-relative d-flex align-items-center justify-content-center flex-column">
+                        <div>
+                            <img src="./assets/img/newspaper-svgrepo-com 2.webp" alt=""
+                                class="information-img position-absolute pt-3 pe-2">
+                        </div>
+                        <div class="position-relative">
+                            <span class="information-number fw-bold p-lg-3 p-2">۴</span>
+                            <span class="information-icon fw-bold position-absolute "><i class="bi bi-plus"></i></span>
+                        </div>
+                        <span class="information-name d-block fw-bold">تعداد مقالات</span>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-6">
+                    <div
+                        class="information-item my-lg-5  position-relative d-flex align-items-center justify-content-center flex-column">
+                        <div>
+                            <img src="./assets/img/speech-bubble-svgrepo-com 2.webp" alt=""
+                                class="information-img position-absolute pt-2">
+                        </div>
+                        <div class="position-relative">
+                            <span class="information-number fw-bold  pe-lg-2 pe-1">۱٬۹۹۳</span>
+                            <span class="information-icon fw-bold position-absolute "><i class="bi bi-plus"></i></span>
+                        </div>
+                        <span class="information-name d-block fw-bold">رضایت مشتریان</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end Statistics and information -->
+
+    <!-- start footer  -->
+    <footer>
+        <div class="container  py-4">
+            <div class="row ">
+                <div class="col-lg-2 col-4 px-0 d-lg-flex d-none">
+                    <div class="d-flex align-items-center justify-content-center flex-column ">
+                        <img src="./assets/img/b5c99bc3a102703aa89316eb254ece860a028755.webp" alt=""
+                            class="footer-logo img-fluid mt-0 pt-0">
+                        <img src="./assets/img/a4755100bebb83bb627895f6a72dde754dd4b579.webp" alt=""
+                            class="bg-white rounded-3 py-1">
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-6 px-lg-0 px-2 pt-lg-3 ">
+                    <div class="">
+                        <div class="border-right-footer rounded">
+                            <span class="title-footer text-white fw-bold rounded-2 p-2">دسته بندی</span>
+                            <div>
+                                <i class="bi bi-telephone text-white"></i>
+                            </div>
+                        </div>
+                        <ul class="list-unstyled Category-list ps-lg-0 ps-2">
+                            <li class=" mt-lg-3 mt-1  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                    کیت مکش
+                                </a>
+                            </li>
+                            <li class=" mt-lg-3 mt-1  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                    منبع اگزوز
+                                </a>
+                            </li>
+                            <li class=" mt-lg-3 mt-1  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                    شمع
+                                </a>
+                            </li>
+                            <li class=" mt-lg-3 mt-1  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                    هدرز
+                                </a>
+                            </li>
+                            <li class=" mt-lg-3 mt-1  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                    تبدیل و فلنج
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6 px-0  Category-list-position">
+                    <div class=" ">
+                        <ul class="list-unstyled Category-list Category-list-2">
+                            <li class=" mt-lg-3 mt-1  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                    میل سوپاپ تقویتی و amz
+                                </a>
+                            </li>
+                            <li class=" mt-lg-3 mt-1  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                    سوزن انژکتور و ریل سوخت
+                                </a>
+                            </li>
+                            <li class=" mt-lg-3 mt-1  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                    وایر تقویتی
+                                </a>
+                            </li>
+                            <li class=" mt-lg-3 mt-1  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                    منیفولد
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 px-0 pt-lg-3 d-lg-flex d-none">
+                    <div class="">
+                        <div class="border-right-footer rounded">
+                            <span class="title-footer text-white fw-bold rounded-2 p-2">پرفروش ترین ها</span>
+                            <div>
+                                <i class="bi bi-telephone text-white"></i>
+                            </div>
+                        </div>
+                        <ul class="list-unstyled list-best-seller">
+                            <li class="mt-lg-3  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <img src="./assets/img/1a4f07d4b3bdbb02ac85d23b749681907d7ca815.webp" alt=""
+                                        class="best-seller-img bg-white rounded-3 img-fluid me-1">
+                                    وایر بوت تقویتی ۲۰۶ تیپ ۲
+                                </a>
+                            </li>
+                            <li class="mt-lg-3  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <img src="./assets/img/34b8274ad4981b3655e0dfb4fdfd47b274288604.webp" alt=""
+                                        class="best-seller-img bg-white rounded-3 img-fluid me-1">
+                                    وایر بوت تقویتی ۲۰۶ تیپ ۲
+                                </a>
+                            </li>
+                            <li class="mt-lg-3  d-flex align-items-center">
+                                <a href="" class="text-decoration-none text-white ">
+                                    <img src="./assets/img/dd5f479d49c68ca3bdb7cd7bd3fb09e609aa3d58.webp" alt=""
+                                        class="best-seller-img bg-white rounded-3 img-fluid me-1">
+                                    وایر بوت تقویتی ۲۰۶ تیپ ۲
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-8 px-lg-0 px-2 pt-lg-3">
+                    <div class="">
+                        <div class="border-right-footer rounded">
+                            <span class="title-footer text-white fw-bold rounded-2 p-2">راه های ارتباطی</span>
+                            <div>
+                                <i class="bi bi-telephone text-white"></i>
+                            </div>
+                        </div>
+                        <ul class="list-unstyled list-contact mt-lg-0 mt-3">
+                            <li class="mt-lg-3  d-flex align-items-center">
+                                <div class="icon-box-footer rounded-3 d-flex align-items-center justify-content-center">
+                                    <i class="bi bi-telephone text-white"></i>
+                                </div>
+                                <a href="tel:۰۵۶ ۳۲۴۰ ۱۱۶۴" class="text-decoration-none text-white ms-lg-3 ms-1">۳۲۴۰
+                                    ۱۱۶۴
+                                    ۰۵۶ </a>
+                            </li>
+                            <li class="mt-lg-3 mt-3  d-flex align-items-center">
+                                <div class="icon-box-footer rounded-3 d-flex align-items-center justify-content-center">
+                                    <i class="bi bi-phone text-white"></i>
+                                </div>
+                                <a href="tel:۰۹۱۵ ۷۲۰ ۴۳۱۶" class="text-decoration-none text-white ms-lg-3 ms-1">۷۲۰
+                                    ۴۳۱۶ ۰۹۱۵ </a>
+                            </li>
+                            <li class="mt-lg-1 mt-0 d-flex align-items-center">
+                                <div class="icon-box-footer rounded-3 d-flex align-items-center justify-content-center">
+                                    <i class="bi bi-geo-alt text-white"></i>
+                                </div>
+                                <p
+                                    class="address-contact text-decoration-none text-white ms-lg-3 ms-1 mt-lg-3 pt-3 pt-lg-0">
+                                    خراسان
+                                    جنوبی-حاجی آباد-ولایت 16
+                                </p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-4 px-0 d-lg-none d-flex">
+                    <div class="d-flex align-items-center justify-content-center flex-column ">
+                        <img src="./assets/img/b5c99bc3a102703aa89316eb254ece860a028755.webp" alt=""
+                            class="footer-logo img-fluid mt-0 pt-0">
+                        <img src="./assets/img/a4755100bebb83bb627895f6a72dde754dd4b579.webp" alt=""
+                            class="bg-white rounded-3 py-1 symbol-trust-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-white footer-item">
+            <div class="container d-flex align-items-center justify-content-between py-2">
+                <span style="color: #414040;">تمام حقوق مادی و معنوی این سایت متعلق به دانشجویار می‌باشد.</span>
+                <div class="d-flex flex-row mt-lg-1 align-items-center">
+                    <a href=""
+                        class="footer-icon-box text-decoration-none rounded-3 d-flex align-items-center justify-content-center me-2 pt-1 ">
+                        <i class="bi bi-send  fs-5 fw-bold"></i>
+                    </a>
+                    <a href=""
+                        class="footer-icon-box text-decoration-none  rounded-3 d-flex align-items-center justify-content-center  pt-1">
+                        <i class="bi bi-instagram  fs-5 "></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- end footer  -->
+
+    <!-- scroll-top  -->
+    <a href="javascript:window.scrollTo(0,0);"
+        class="scroll-top btn smoothScroll  rounded position-fixed py-2 px-3  d-flex align-items-center justify-content-center"
+        style="display: none; opacity: 0; transition: opacity 0.3s ease;">
+        <i class="bi bi-chevron-up fw-bold text-white "></i>
+    </a>
+
+    <!-- start Category submenu -->
+    <div id="categorySubmenu" class="d-none">
+        <div class="row">
+            <div class="col-4  px-0">
+                <div class="">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('sham')">
+                        <div class=" p-2 rounded-top List-car-parts-item category-item">
+                            <img src="assets/img/35a587c6742a413aa1ab2ebb2b6f93e2b0f86da1.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">شمع</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('wire')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/e72a206583464a7102531bab6b405717849dd633.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">وایر تقویتی</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('headers')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/426783a48692436097abdab534b7079a9c4cdbc1.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">هدرز</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('exhaust')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/998e63146fe12ee119afab793a30602f3e325228.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">منبع اگزوز</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('manifold')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/4918c504a72a52d1a985c5e251f70298031fbd1f.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">منیفولد</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('converter')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/965f11af4fbfdabf40d8385f20ba35ed511a500d.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">تبدیل و فلنج</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="my-1">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('injector')">
+                        <div class=" p-2  List-car-parts-item category-item">
+                            <img src="assets/img/e79c2204d0e985445706074d54624b5fdb068b4e.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">سوزن انژکتور و ریل سوخت</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="">
+                    <a href="#" class="text-decoration-none text-black" onclick="toggleCategoryColumns('suction')">
+                        <div class=" p-2 rounded-bottom List-car-parts-item category-item">
+                            <img src="assets/img/34af6e1d31306e4272034f3f0b352ddf8b597381.webp" alt=""
+                                class="Category-submenu-img">
+                            <span class="Category-submenu-title fw-semibold">کیت مکش</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="col-4  px-0 d-none category-column" id="headersColumn2">
+                <div class="pt-3 ps-3">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-layout-wtf fs-6"></i>
+                        <span class="Category-submenu-title fw-bold ps-2">براساس جنس</span>
+                    </div>
+                    <ul class="list-unstyled Category-list Category-submenu-title text-black">
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none  text-black">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                میل سوپاپ تقویتی و amz
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                سوزن انژکتور و ریل سوخت
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-4  px-0 d-none category-column" id="headersColumn3">
+                <div class="pt-3 ps-3">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-layout-wtf fs-6"></i>
+                        <span class="Category-submenu-title fw-bold ps-2">براساس مدل ماشین</span>
+                    </div>
+                    <ul class="list-unstyled Category-list Category-submenu-title text-black">
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none  text-black">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز پراید
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز ۲۰۶
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز EF۷
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز TU۵
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز ۴۰۵
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز تیبا
+                            </a>
+                        </li>
+                        <li class=" d-flex align-items-center pt-1">
+                            <a href="" class="text-decoration-none text-black ">
+                                <i class="bi bi-circle-fill text-white pe-lg-1"></i>
+                                هدرز پارس
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end Category submenu -->
+
+    <script src="assets/app.js"></script>
+
+
+</body>
+
+</html>
